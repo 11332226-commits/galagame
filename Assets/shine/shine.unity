@@ -5578,9 +5578,9 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.00022798435
+    x: 0.00057955633
     y: 0
-    width: 0.999544
+    width: 0.99884087
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
@@ -28331,9 +28331,9 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.00022798435
+    x: 0.00057955633
     y: 0
-    width: 0.999544
+    width: 0.99884087
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
@@ -28454,7 +28454,7 @@ MonoBehaviour:
   allowAllSkip: 0
   unscaledTime: 0
   fadeTextures:
-  - texture: {fileID: 2800000, guid: 2b41862167050514aa9c906c9e25f148, type: 3}
+  - texture: {fileID: 2800000, guid: a3e40112e8b0c164ea8bd6d089e0ac55, type: 3}
     videoPath: 
     fadeInTime: 1
     duration: 2
