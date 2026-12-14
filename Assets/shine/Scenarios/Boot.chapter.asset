@@ -47,38 +47,198 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - "\u59731"
+      - "\u59731\u54C0"
       - "\u514B\u840A\u5152"
       - 
       - 
       - 
       - 
       - 
-      - .5
+      - .7
       - 
-      - "\u59731.png"
+      - "\u59731\u54C0"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/Q\u59731\u54C0"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 2
       debugIndex: 2
       strings:
-      - "\u59732"
+      - "\u59731\u6A02"
+      - "\u514B\u840A\u5152"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .7
+      - 
+      - "\u59731\u6A02"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/Q\u59731\u6A02"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u59731\u559C"
+      - "\u514B\u840A\u5152"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .7
+      - 
+      - "\u59731\u559C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/Q\u59731\u559C"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u59731\u6012"
+      - "\u514B\u840A\u5152"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .7
+      - 
+      - "\u59731\u6012"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/Q\u59731\u6012"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u59732\u54C0"
       - "\u4F0A\u840A\u7433"
       - 
       - 
       - 
       - 
       - 
-      - .5
+      - .7
       - 
-      - "\u59732.png"
+      - "\u59732\u54C0"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/Q\u59732\u54C0"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - "\u59732\u559C"
+      - "\u4F0A\u840A\u7433"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .7
+      - 
+      - "\u59732\u559C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/Q\u5973\u559C"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - "\u59732\u6012"
+      - "\u4F0A\u840A\u7433"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .7
+      - 
+      - "\u59732\u6012"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/Q\u59732\u6012"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - "\u59732\u6A02"
+      - "\u4F0A\u840A\u7433"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .7
+      - 
+      - "\u59732\u6A02"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/Q\u59732\u6A02"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Character
     type: 1
-    textLength: 192
+    textLength: 325
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
   - rows:
@@ -107,7 +267,7 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - "\u5EAD\u9662 (1)"
+      - "\u5EAD\u9662"
       - Bg
       - 
       - 
@@ -115,14 +275,14 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u5EAD\u9662 (1).png"
+      - "\u5EAD\u9662.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 2
       debugIndex: 2
       strings:
-      - "\u5EAD\u9662 (2)"
+      - "\u8FA6\u516C\u5BA4"
       - Bg
       - 
       - 
@@ -130,14 +290,14 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u5EAD\u9662 (2).png"
+      - "\u8FA6\u516C\u5BA4.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 3
       debugIndex: 3
       strings:
-      - "\u5EAD\u9662 (3)"
+      - "\u8D70\u5ECA"
       - Bg
       - 
       - 
@@ -145,13 +305,13 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u5EAD\u9662 (3).png"
+      - "\u8D70\u5ECA.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Texture
     type: 1
-    textLength: 166
+    textLength: 144
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
   - rows:
@@ -394,9 +554,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - Happy
+      - Happy
+      - Bgm
+      - Happy
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 55
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
   - rows:
