@@ -44,9 +44,41 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u59731"
+      - "\u514B\u840A\u5152"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u59731.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u59732"
+      - "\u4F0A\u840A\u7433"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u59732.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Character
     type: 1
-    textLength: 166
+    textLength: 192
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
   - rows:
@@ -72,9 +104,54 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u5EAD\u9662 (1)"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5EAD\u9662 (1).png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u5EAD\u9662 (2)"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5EAD\u9662 (2).png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u5EAD\u9662 (3)"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5EAD\u9662 (3).png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 166
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
   - rows:
@@ -115,9 +192,42 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u4E2D\u9593"
+      - Character
+      - 0
+      - -80
+      - 200
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u5DE6\u908A"
+      - Character
+      - -300
+      - -80
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u53F3\u908A"
+      - Character
+      - 300
+      - -80
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Layer
     type: 1
-    textLength: 109
+    textLength: 168
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
   - rows:
