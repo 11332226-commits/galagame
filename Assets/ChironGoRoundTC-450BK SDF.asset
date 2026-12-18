@@ -174,7 +174,7 @@ MonoBehaviour:
   m_AtlasTextures:
   - {fileID: 2392301829303213399}
   m_AtlasTextureIndex: 0
-  m_IsMultiAtlasTexturesEnabled: 0
+  m_IsMultiAtlasTexturesEnabled: 1
   m_GetFontFeatures: 1
   m_ClearDynamicDataOnBuild: 1
   m_AtlasWidth: 1024
@@ -189,7 +189,11 @@ MonoBehaviour:
     m_Height: 1023
   m_FontFeatureTable:
     m_MultipleSubstitutionRecords: []
-    m_LigatureSubstitutionRecords: []
+    m_LigatureSubstitutionRecords:
+    - m_ComponentGlyphIDs: 8ac500008ac500008ac50000
+      m_LigatureGlyphID: 1356
+    - m_ComponentGlyphIDs: 8ac500008ac50000
+      m_LigatureGlyphID: 1355
     m_GlyphPairAdjustmentRecords: []
     m_MarkToBaseAdjustmentRecords: []
     m_MarkToMarkAdjustmentRecords: []
