@@ -546,7 +546,7 @@ MonoBehaviour:
       debugIndex: 46
       strings:
       - If
-      - CandyChoice = 1
+      - CandyChoice == 1
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -775,7 +775,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Start
     type: 1
-    textLength: 1634
+    textLength: 1635
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
     entityIndexTbl: 
@@ -2076,7 +2076,7 @@ MonoBehaviour:
       debugIndex: 46
       strings:
       - If
-      - CandyChoice = 1
+      - CandyChoice == 1
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -2305,6 +2305,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Start
     type: 1
-    textLength: 1634
+    textLength: 1635
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
