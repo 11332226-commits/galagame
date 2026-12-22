@@ -236,9 +236,33 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings:
+      - "\u59732\u7F9E"
+      - "\u4F0A\u840A\u7433"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .7
+      - 
+      - "\u59732\u7F9E"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/Q\u59732\u7F9E"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Character
     type: 1
-    textLength: 325
+    textLength: 345
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
   - rows:
@@ -327,6 +351,36 @@ MonoBehaviour:
     - rowIndex: 5
       debugIndex: 5
       strings:
+      - "\u8FA6\u516C\u5BA4\u96E8"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u8FA6\u516C\u5BA4\u96E8.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - "\u5EAD\u9662\u9EC3\u660F"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5EAD\u9662\u9EC3\u660F.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
       - "\u7CD6\u679C"
       - Sprite
       - 
@@ -339,8 +393,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 6
-      debugIndex: 6
+    - rowIndex: 8
+      debugIndex: 8
       strings:
       - Cg1
       - Event
@@ -354,8 +408,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 7
-      debugIndex: 7
+    - rowIndex: 9
+      debugIndex: 9
       strings:
       - Cg2
       - Event
@@ -369,8 +423,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 8
-      debugIndex: 8
+    - rowIndex: 10
+      debugIndex: 10
       strings:
       - Cg3
       - Event
@@ -384,8 +438,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 9
-      debugIndex: 9
+    - rowIndex: 11
+      debugIndex: 11
       strings:
       - Cg4
       - Event
@@ -399,8 +453,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 10
-      debugIndex: 10
+    - rowIndex: 12
+      debugIndex: 12
       strings:
       - Cg5
       - Event
@@ -414,9 +468,54 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 13
+      debugIndex: 13
+      strings:
+      - Cg6
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Cg6.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 14
+      debugIndex: 14
+      strings:
+      - Cg7
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Cg7.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 15
+      debugIndex: 15
+      strings:
+      - Cg8
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Cg8.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Texture
     type: 1
-    textLength: 245
+    textLength: 318
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
   - rows:
@@ -693,6 +792,26 @@ MonoBehaviour:
     - rowIndex: 3
       debugIndex: 3
       strings:
+      - Sad Ending
+      - Sad Ending
+      - Bgm
+      - Sad Ending
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - Wait What
+      - Wait What
+      - Bgm
+      - Wait What
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
       - "\u76E4\u5B50\u8072"
       - "\u76E4\u5B50\u8072"
       - Se
@@ -700,9 +819,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - "\u4FEE\u526A\u8072"
+      - "\u4FEE\u526A\u8072"
+      - Se
+      - "\u4FEE\u526A\u8072"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - "\u66F8\u672C\u6389\u843D"
+      - "\u66F8\u672C\u6389\u843D"
+      - Se
+      - "\u66F8\u672C\u6389\u843D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - "\u96E8\u8072"
+      - "\u96E8\u8072"
+      - Se
+      - "\u96E8\u8072"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Sound
     type: 1
-    textLength: 81
+    textLength: 177
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
   - rows:
@@ -744,9 +893,18 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - evelyn_affection
+      - Int
+      - 0
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Param
     type: 1
-    textLength: 85
+    textLength: 105
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
   - rows:
