@@ -769,13 +769,1420 @@ MonoBehaviour:
     - rowIndex: 65
       debugIndex: 65
       strings:
+      - Bg
+      - "\u8D70\u5ECA"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 66
+      debugIndex: 66
+      strings:
+      - Bgm
+      - Happy
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 67
+      debugIndex: 67
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F86\u5230\u5967\u723E\u7DAD\u65AF\u838A\u5712\u7684\u7B2C\u4E09\u5929\uFF0C\u6211\u7D42\u65BC\u7A0D\u5FAE\u6478\u6E05\u4E86\u9019\u88E1\u7684\u52D5\u7DDA\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 68
+      debugIndex: 68
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4ECA\u5929\u7684\u4EFB\u52D9\u5F88\u7C21\u55AE\u2014\u2014\u628A\u525B\u6CE1\u597D\u7684\u4F2F\u7235\u8336\u548C\u9EDE\u5FC3\uFF0C\u9001\u5230\u5927\u516C\u7684\u66F8\u623F\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 69
+      debugIndex: 69
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u2026\u2026\u7406\u8AD6\u4E0A\u5F88\u7C21\u55AE\uFF0C\u53EA\u8981\u6211\u4E0D\u8981\u88AB\u81EA\u5DF1\u8EAB\u4E0A\u7684\u570D\u88D9\u5E36\u5B50\u7D46\u5012\u7684\u8A71\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 70
+      debugIndex: 70
+      strings:
+      - Se
+      - "\u76E4\u5B50\u8072"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 71
+      debugIndex: 71
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u300C\u55DA\u54C7\u2014\u2014\uFF01\u300D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 72
+      debugIndex: 72
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5C0F\u5FC3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 73
+      debugIndex: 73
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5C31\u5728\u8336\u676F\u5DEE\u9EDE\u98DB\u51FA\u53BB\u7684\u77AC\u9593\uFF0C\u4E00\u96D9\u6234\u8457\u767D\u624B\u5957\u7684\u624B\u7A69\u7A69\u6258\u4F4F\u4E86\u6258\u76E4\u5E95\u90E8\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 74
+      debugIndex: 74
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u514B\u840A\u5152\u4E0D\u77E5\u4F55\u6642\u51FA\u73FE\u5728\u6211\u8EAB\u5074\uFF0C\u9023\u547C\u5438\u90FD\u6C92\u6709\u4E82\u4E00\u4E0B\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 75
+      debugIndex: 75
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u514B\u3001\u514B\u840A\u5152\u5C0F\u59D0\uFF01\u8B1D\u5929\u8B1D\u5730\uFF0C\u5DEE\u9EDE\u5C31\u8981\u8CE0\u511F\u4E00\u53EA\u6BD4\u6211\u4EBA\u9084\u8CB4\u7684\u9AA8\u74F7\u676F\u4E86\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 76
+      debugIndex: 76
+      strings:
+      - Character
+      - "\u59731\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u771F\u662F\u4E0D\u8B93\u4EBA\u7701\u5FC3\u5462\u3002\u9019\u5957\u8336\u5177\u78BA\u5BE6\u662F\u53E4\u8463\uFF0C\u6454\u7834\u4E86\u5927\u516C\u5927\u6982\u6703\u7F70\u59B3\u6D17\u4E00\u500B\u6708\u7684\u7897\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 77
+      debugIndex: 77
+      strings:
+      - Character
+      - "\u59731\u54C0"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0D\u904E\u6BD4\u8D77\u676F\u5B50\uFF0C\u6211\u66F4\u64D4\u5FC3\u71B1\u8336\u6703\u71D9\u5230\u59B3\u7684\u624B\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 78
+      debugIndex: 78
+      strings:
+      - Character
+      - "\u59731\u54C0"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u8B93\u6211\u770B\u770B\uFF0C\u6709\u6C92\u6709\u7051\u5230\u8896\u5B50\u4E0A\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 79
+      debugIndex: 79
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6C92\u6709\u6C92\u6709\uFF0C\u59B3\u53CD\u61C9\u592A\u5FEB\u4E86\uFF0C\u9023\u4E00\u6EF4\u90FD\u6C92\u7051\u51FA\u4F86\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 80
+      debugIndex: 80
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u90A3\u5C31\u597D\u3002\u59B3\u770B\u59B3\uFF0C\u982D\u9AEE\u90FD\u8DD1\u4E82\u4E86\uFF0C\u7AD9\u597D\u5225\u52D5\u5594\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 81
+      debugIndex: 81
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5979\u9806\u624B\u5E6B\u6211\u628A\u6ED1\u843D\u7684\u9AEE\u7D72\u5225\u5230\u8033\u5F8C\uFF0C\u52D5\u4F5C\u8F15\u67D4\u5F97\u8B93\u4EBA\u6709\u9EDE\u4E0D\u597D\u610F\u601D\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 82
+      debugIndex: 82
+      strings:
+      - Character
+      - "\u59731\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u8A71\u8AAA\u56DE\u4F86\uFF0C\u6628\u5929\u6559\u59B3\u8D70\u7684\u90A3\u689D\u5074\u5ECA\uFF0C\u4ECA\u5929\u600E\u9EBC\u6C92\u8D70\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 83
+      debugIndex: 83
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u60F3\u8AAA\u6B63\u5EF3\u6BD4\u8F03\u4EAE\uFF0C\u7D50\u679C\u5730\u6BEF\u908A\u7DE3\u6709\u9EDE\u7FF9\u8D77\u4F86\uFF0C\u5DEE\u9EDE\u5C31\u8868\u6F14\u539F\u5730\u8D77\u98DB\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 84
+      debugIndex: 84
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u5475\u5475\uFF0C\u4E0B\u6B21\u8A18\u5F97\u9760\u7246\u8D70\u3002\u9019\u88E1\u7684\u5EFA\u7BC9\u8001\u820A\uFF0C\u9023\u5730\u6BEF\u90FD\u5728\u6B3A\u8CA0\u65B0\u4EBA\u5462\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 85
+      debugIndex: 85
+      strings:
+      - Character
+      - "\u59731\u54C0"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u5C0D\u4E86\uFF0C\u525B\u624D\u5728\u5EDA\u623F\u770B\u59B3\u597D\u50CF\u5F88\u7D2F\uFF0C\u81C9\u8272\u4E5F\u6709\u9EDE\u767D\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 86
+      debugIndex: 86
+      strings:
+      - Character
+      - "\u59731\u6A02"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u9019\u662F\u4ECA\u5929\u5269\u4E0B\u7684\u70E4\u53F8\u5EB7\uFF0C\u5857\u4E86\u59B3\u6628\u5929\u591A\u770B\u5169\u773C\u7684\u8393\u679C\u91AC\u3002\u8D81\u5927\u516C\u6C92\u6CE8\u610F\uFF0C\u5148\u5403\u4E00\u53E3\u588A\u588A\u809A\u5B50\u5427\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 87
+      debugIndex: 87
+      strings:
+      - BgEvent
+      - Cg4
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 88
+      debugIndex: 88
+      strings:
+      - WaitInput
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 89
+      debugIndex: 89
+      strings:
+      - BgEventOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 90
+      debugIndex: 90
+      strings:
+      - Bg
+      - "\u8D70\u5ECA"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 91
+      debugIndex: 91
+      strings:
+      - Selection
+      - '*Choice_Feed'
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5F35\u5634\u8B93\u514B\u840A\u5152\u9935\uFF08\u7A0D\u5FAE\u6709\u9EDE\u5BB3\u7F9E\uFF09"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 92
+      debugIndex: 92
+      strings:
+      - Selection
+      - '*Choice_EatSelf'
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u81EA\u5DF1\u63A5\u904E\u4F86\u5FEB\u901F\u5403\u6389"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 93
+      debugIndex: 93
+      strings:
+      - '*Choice_Feed'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 94
+      debugIndex: 94
+      strings:
+      - Param
+      - Claire_affection+= 2
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 95
+      debugIndex: 95
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u90A3\u3001\u90A3\u5C31\u606D\u656C\u4E0D\u5982\u5F9E\u547D\u4E86\u2026\u2026\u5514\uFF0C\u597D\u597D\u5403\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 96
+      debugIndex: 96
+      strings:
+      - Character
+      - "\u59731\u6A02"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u5475\u5475\uFF0C\u50CF\u96BB\u8CAA\u5403\u7684\u5C0F\u677E\u9F20\u4E00\u6A23\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 97
+      debugIndex: 97
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u6162\u4E00\u9EDE\uFF0C\u6C92\u6709\u4EBA\u6703\u8DDF\u59B3\u6436\u3002\u5634\u89D2\u6CBE\u5230\u4E00\u9EDE\u5C51\u5C51\u4E86\uFF0C\u5225\u52D5\u2014\u2014"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 98
+      debugIndex: 98
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5979\u6EFF\u8DB3\u5730\u7787\u8D77\u7D2B\u8272\u7684\u773C\u775B\uFF0C\u8F15\u8F15\u64E6\u6389\u6211\u5634\u89D2\u7684\u4E00\u9EDE\u788E\u5C51\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 99
+      debugIndex: 99
+      strings:
+      - Jump
+      - '*After_Scone'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 100
+      debugIndex: 100
+      strings:
+      - '*Choice_EatSelf'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 101
+      debugIndex: 101
+      strings:
+      - Param
+      - Claire_affection+= 1
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 102
+      debugIndex: 102
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u8B1D\u8B1D\u514B\u840A\u5152\u5C0F\u59D0\uFF01\u6211\u5F97\u8D95\u5FEB\u5403\uFF0C\u4E0D\u7136\u88AB\u5927\u516C\u767C\u73FE\u5C31\u6158\u4E86"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 103
+      debugIndex: 103
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u6162\u6162\u5403\u6C92\u95DC\u4FC2\uFF0C\u9019\u9EDE\u6642\u9593\uFF0C\u6211\u9084\u662F\u80FD\u5E6B\u59B3\u62D6\u4F4F\u7684\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 104
+      debugIndex: 104
+      strings:
+      - Character
+      - "\u59731\u54C0"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u5927\u516C\u96D6\u7136\u5634\u4E0A\u5147\uFF0C\u4F46\u5176\u5BE6\u4E5F\u6C92\u90A3\u9EBC\u4E0D\u8B1B\u9053\u7406\u2026\u2026\u5927\u6982\u5427\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 105
+      debugIndex: 105
+      strings:
+      - '*After_Scone'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 106
+      debugIndex: 106
+      strings:
+      - StopBgm
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 107
+      debugIndex: 107
+      strings:
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 108
+      debugIndex: 108
+      strings:
+      - Bgoff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 109
+      debugIndex: 109
+      strings:
+      - Bg
+      - "\u8FA6\u516C\u5BA4"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 110
+      debugIndex: 110
+      strings:
+      - Bgm
+      - Fake
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 111
+      debugIndex: 111
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u7A0D\u5FAE\u88DC\u5145\u5B8C\u9AD4\u529B\u5F8C\uFF0C\u6211\u7AEF\u8457\u8336\u76E4\u6572\u4E86\u6572\u66F8\u623F\u7684\u9580\uFF0C\u8D70\u9032\u4E86\u660E\u4EAE\u7684\u623F\u9593\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 112
+      debugIndex: 112
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F0A\u840A\u7433\u5927\u516C\u4F9D\u7136\u5750\u5728\u66F8\u684C\u5F8C\u6279\u6539\u516C\u6587\uFF0C\u91D1\u8272\u7684\u77ED\u9AEE\u5728\u5348\u5F8C\u967D\u5149\u4E0B\u6CDB\u8457\u6DE1\u6DE1\u7684\u5149\u6FA4\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 113
+      debugIndex: 113
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5979\u982D\u4E5F\u6C92\u62AC\uFF0C\u53EA\u662F\u7528\u4E00\u8CAB\u51B7\u6DE1\u7684\u8A9E\u6C23\u958B\u53E3\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 114
+      debugIndex: 114
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u6BD4\u9810\u5B9A\u6642\u9593\u665A\u4E86\u4E09\u5206\u9418\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 115
+      debugIndex: 115
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u8A18\u5F97\u6211\u6709\u8AAA\u904E\uFF0C\u838A\u5712\u88E1\u4E0D\u990A\u6C92\u6709\u6642\u9593\u89C0\u5FF5\u7684\u54E1\u5DE5\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 116
+      debugIndex: 116
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u975E\u3001\u975E\u5E38\u62B1\u6B49\uFF01\u525B\u624D\u5728\u8D70\u5ECA\u5DEE\u9EDE\u6ED1\u5012\uFF0C\u591A\u8667\u514B\u840A\u5152\u5C0F\u59D0\u5E6B\u5FD9\u2014\u2014"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 117
+      debugIndex: 117
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u2026\u2026\u6ED1\u5012\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 118
+      debugIndex: 118
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u5730\u6BEF\u908A\u7DE3\u53C8\u7FF9\u8D77\u4F86\u4E86\uFF1F\u6C92\u53D7\u50B7\u5C31\u597D\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 119
+      debugIndex: 119
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5979\u505C\u9813\u4E86\u534A\u79D2\uFF0C\u9019\u624D\u62AC\u8D77\u85CD\u8272\u7684\u773C\u775B\u6383\u4E86\u6211\u4E00\u773C\uFF0C\u6700\u5F8C\u8996\u7DDA\u843D\u5728\u6211\u5634\u89D2\u2014\u2014\u4EE5\u53CA\u6211\u8EAB\u65C1\u7B11\u5F97\u4E00\u81C9\u7121\u5BB3\u7684\u514B\u840A\u5152\u8EAB\u4E0A\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 120
+      debugIndex: 120
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0D\u904E\uFF0C\u59B3\u770B\u8D77\u4F86\u5012\u662F\u4E0D\u50CF\u525B\u53D7\u904E\u9A5A\u5687\u7684\u6A23\u5B50\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 121
+      debugIndex: 121
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u514B\u840A\u5152\u3002\u8336\u76E4\u88E1\u5C11\u4E86\u4E00\u584A\u53F8\u5EB7\uFF0C\u5EDA\u623F\u7684\u54C1\u7BA1\u4EC0\u9EBC\u6642\u5019\u8B8A\u5DEE\u4E86\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 122
+      debugIndex: 122
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u54E6\uFF1F\u5927\u516C\u7684\u773C\u775B\u9084\u662F\u9019\u9EBC\u92B3\u5229\u5462\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 123
+      debugIndex: 123
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u4E5F\u8A31\u662F\u70E4\u76E4\u592A\u6EFF\uFF0C\u6211\u66FF\u5927\u516C\u300E\u5148\u6AA2\u67E5\u300F\u904E\u4E00\u584A\u4E86\u5427\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 124
+      debugIndex: 124
+      strings:
+      - Character
+      - "\u59731\u54C0"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u7562\u7ADF\u9019\u5B69\u5B50\u770B\u8D77\u4F86\u5F88\u8F9B\u82E6\uFF0C\u9700\u8981\u88DC\u5145\u9EDE\u7CD6\u5206\u624D\u80FD\u597D\u597D\u5DE5\u4F5C\u3002\u800C\u4E14\u8393\u679C\u91AC\u653E\u4E45\u4E86\u6703\u5F71\u97FF\u98A8\u5473\uFF0C\u60A8\u8AAA\u5C0D\u5427\uFF0C\u5927\u516C\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 125
+      debugIndex: 125
+      strings:
+      - Character
+      - "\u59731\u54C0"
+      - 
+      - "\u5DE6\u908A"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 126
+      debugIndex: 126
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u53F3\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u6AA2\u67E5\u54C1\u7BA1\u9700\u8981\u628A\u6574\u584A\u90FD\u5403\u6389\u55CE\uFF1F\u6211\u600E\u9EBC\u4E0D\u77E5\u9053\u5973\u50D5\u9577\u9084\u6709\u9019\u7A2E\u8077\u6B0A\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 127
+      debugIndex: 127
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u9019\u53EB\u63D0\u524D\u66FF\u5927\u516C\u6392\u9664\u98A8\u96AA\uFF0C\u4E5F\u7B97\u662F\u6211\u7684\u4E00\u9EDE\u79C1\u5FC3\u5427\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 128
+      debugIndex: 128
+      strings:
+      - Character
+      - "\u59731\u54C0"
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u5982\u679C\u5927\u516C\u4ECB\u610F\uFF0C\u6211\u9019\u5C31\u53BB\u5EDA\u623F\u518D\u70E4\u4E00\u76E4\u65B0\u7684\uFF0C\u53EA\u662F\u2026\u2026\u90A3\u6A23\u53EF\u80FD\u53C8\u6703\u8B93\u9019\u5B69\u5B50\u591A\u8DD1\u4E00\u8D9F\u5594\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 129
+      debugIndex: 129
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\uFF08\u7B49\u3001\u7B49\u7B49\uFF0C\u9019\u5169\u500B\u4EBA\u70BA\u4EC0\u9EBC\u597D\u50CF\u9694\u7A7A\u5728\u653E\u9583\u96FB\u2026\u2026\u662F\u6211\u932F\u89BA\u55CE\uFF1F\uFF09"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 130
+      debugIndex: 130
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F0A\u840A\u7433\u6DE1\u6DE1\u5730\u54FC\u4E86\u4E00\u8072\uFF0C\u4F38\u624B\u62FF\u8D77\u8336\u676F\u559D\u4E86\u4E00\u53E3\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 131
+      debugIndex: 131
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u53F3\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0D\u7528\u4E86\uFF0C\u4E00\u76E4\u5C31\u5920\u4E86\u3002\u7D05\u8336\u6EAB\u5EA6\u525B\u597D\uFF0C\u9019\u6B21\u7B97\u59B3\u53CA\u683C\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 132
+      debugIndex: 132
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u53F3\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0B\u6B21\u8981\u88DC\u5145\u7CD6\u5206\uFF0C\u76F4\u63A5\u5750\u8457\u5403\u3002\u6211\u4E0D\u559C\u6B61\u54E1\u5DE5\u5728\u8D70\u5ECA\u4E0A\u908A\u8D70\u908A\u5403\uFF0C\u4E5F\u4E0D\u559C\u6B61\u6709\u4EBA\u501F\u82B1\u737B\u4F5B\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 133
+      debugIndex: 133
+      strings:
+      - Character
+      - "\u59731\u6A02"
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u662F\uFF0C\u6211\u6703\u597D\u597D\u8A18\u4F4F\u7684\uFF0C\u5927\u516C\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 134
+      debugIndex: 134
+      strings:
+      - BgEvent
+      - Cg5
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5979\u8AAA\u5B8C\uFF0C\u9806\u624B\u5F9E\u66F8\u684C\u62BD\u5C5C\u88E1\u63A8\u4E86\u4E00\u5C0F\u789F\u5305\u88DD\u7CBE\u7DFB\u7684\u8702\u871C\u65B9\u7CD6\u5230\u684C\u7DE3\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 135
+      debugIndex: 135
+      strings:
+      - WaitInput
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 136
+      debugIndex: 136
+      strings:
+      - BgEventOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 137
+      debugIndex: 137
+      strings:
+      - Bg
+      - "\u8FA6\u516C\u5BA4"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 138
+      debugIndex: 138
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u2026\u2026\u90A3\u662F\u9818\u4E3B\u6703\u8B70\u7684\u4F34\u624B\u79AE\uFF0C\u6211\u4E0D\u5403\u751C\u98DF\u3002\u653E\u8457\u4E5F\u662F\u6D6A\u8CBB\uFF0C\u59B3\u62FF\u53BB\u8655\u7406\u6389\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 139
+      debugIndex: 139
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u54A6\uFF1F\u7D66\u6211\u55CE\uFF1F\u9019\u5305\u88DD\u770B\u8D77\u4F86\u5F88\u8CB4\u8036\u2026\u2026\u8B1D\u8B1D\u5927\u516C\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 140
+      debugIndex: 140
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0D\u7528\u8B1D\u6211\uFF0C\u90A3\u662F\u9806\u624B\u7684\u3002\u6211\u53EA\u662F\u4E0D\u559C\u6B61\u684C\u4E0A\u5806\u6EFF\u6C92\u7528\u7684\u6771\u897F\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 141
+      debugIndex: 141
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u9084\u6709\uFF0C\u4E0D\u6E96\u518D\u7B28\u624B\u7B28\u8173\u7684\uFF0C\u4E0B\u6B21\u6253\u7FFB\u8336\u6C34\u5C31\u6263\u59B3\u85AA\u6C34\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 142
+      debugIndex: 142
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u53F3\u908A"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 143
+      debugIndex: 143
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u807D\u898B\u4E86\u55CE\uFF1F\u5927\u516C\u9019\u662F\u5728\u95DC\u5FC3\u59B3\u5594\u3002\u96D6\u7136\u65B9\u5F0F\u6BD4\u8F03\u7279\u5225\u4E00\u9EDE\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 144
+      debugIndex: 144
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u53F3\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u514B\u840A\u5152\uFF0C\u59B3\u4ECA\u5929\u7684\u8A71\u7279\u5225\u591A\u3002\u6771\u5074\u82B1\u623F\u7684\u5831\u8868\u9084\u6C92\u9001\u904E\u4F86\u5427\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 145
+      debugIndex: 145
+      strings:
+      - Character
+      - "\u59731\u6A02"
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u54CE\u5440\uFF0C\u88AB\u767C\u73FE\u4E86\u3002\u90A3\u9EBC\u6211\u5C31\u5148\u4E0D\u6253\u64FE\u5927\u516C\u8207\u300E\u8655\u7406\u4F34\u624B\u79AE\u300F\u7684\u6642\u9593\u4E86\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 146
+      debugIndex: 146
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u96D6\u7136\u5634\u4E0A\u9084\u662F\u9019\u9EBC\u5147\uFF0C\u4F46\u624B\u88E1\u7684\u8702\u871C\u65B9\u7CD6\u537B\u6696\u70D8\u70D8\u7684\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 147
+      debugIndex: 147
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u770B\u8457\u514B\u840A\u5152\u5728\u4E00\u65C1\u610F\u5473\u6DF1\u9577\u5730\u5FAE\u7B11\uFF0C\u6211\u62B1\u8457\u7A7A\u6258\u76E4\u4E5F\u8D95\u7DCA\u8DDF\u8457\u9000\u51FA\u4E86\u66F8\u623F\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 148
+      debugIndex: 148
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5C31\u5728\u9580\u5373\u5C07\u95DC\u4E0A\u7684\u90A3\u4E00\u523B\uFF0C\u6211\u7121\u610F\u9593\u56DE\u982D\u77A5\u4E86\u4E00\u773C\u2014\u2014"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 149
+      debugIndex: 149
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F0A\u840A\u7433\u4E26\u6C92\u6709\u7E7C\u7E8C\u770B\u6587\u4EF6\uFF0C\u800C\u662F\u900F\u904E\u9580\u7E2B\uFF0C\u975C\u975C\u5730\u671B\u8457\u6211\u96E2\u958B\u7684\u65B9\u5411\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 150
+      debugIndex: 150
+      strings:
+      - StopBgm
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 151
+      debugIndex: 151
+      strings:
+      - Bgoff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 152
+      debugIndex: 153
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F86\u5230\u5967\u723E\u7DAD\u65AF\u838A\u5712\u7684\u7B2C\u4E8C\u500B\u6708\uFF0C\u6211\u5DF2\u7D93\u5B8C\u5168\u7FD2\u6163\u4E86\u9019\u88E1\u7684\u7BC0\u594F\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 153
+      debugIndex: 154
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4ECA\u5929\u539F\u672C\u6253\u7B97\u53BB\u5EAD\u5712\u6536\u66EC\u4E7E\u7684\u5E8A\u55AE\uFF0C\u8AB0\u77E5\u9053\u5929\u6C23\u8AAA\u8B8A\u5C31\u8B8A\uFF0C\u8F49\u773C\u5C31\u4E0B\u8D77\u4E86\u50BE\u76C6\u5927\u96E8\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 154
+      debugIndex: 156
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u54C8\u557E\u2014\u2014\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 155
+      debugIndex: 157
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u63C9\u4E86\u63C9\u9F3B\u5B50\uFF0C\u62B1\u8457\u525B\u6436\u6551\u56DE\u4F86\u7684\u5E8A\u55AE\u7AD9\u5728\u66F8\u623F\u9580\u53E3\uFF0C\u8896\u53E3\u9084\u6FD5\u4E86\u4E00\u5C0F\u584A\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 156
+      debugIndex: 158
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u7AD9\u5728\u9580\u53E3\u5439\u51B7\u98A8\uFF0C\u662F\u5ACC\u838A\u5712\u7684\u91AB\u85E5\u8CBB\u592A\u591A\uFF0C\u60F3\u66FF\u6211\u6E2C\u8A66\u4E00\u4E0B\u55CE\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 157
+      debugIndex: 159
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u975E\u3001\u975E\u5E38\u62B1\u6B49\uFF0C\u5927\u516C\u5927\u4EBA\uFF01\u6211\u53EA\u662F\u60F3\u5148\u628A\u9019\u758A\u55AE\u5B50\u653E\u56DE\u65C1\u908A\u7684\u5132\u85CF\u5BA4\uFF0C\u99AC\u4E0A\u5C31\u53BB\u63DB\u8863\u670D\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 158
+      debugIndex: 160
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u9032\u4F86\u3002\u9580\u95DC\u4E0A\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 159
+      debugIndex: 161
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5979\u628A\u7FBD\u6BDB\u7B46\u5F80\u684C\u4E0A\u4E00\u653E\uFF0C\u8D77\u8EAB\u7E5E\u904E\u66F8\u684C\u8D70\u4E86\u904E\u4F86\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 160
+      debugIndex: 162
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5E73\u6642\u7E3D\u89BA\u5F97\u5979\u9AD8\u4E0D\u53EF\u6500\uFF0C\u8D70\u8FD1\u4E86\u624D\u767C\u73FE\uFF0C\u5979\u8EAB\u4E0A\u6709\u7A2E\u5F88\u6DE1\u7684\u96EA\u677E\u8207\u820A\u66F8\u9801\u7684\u6C23\u5473\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 161
+      debugIndex: 163
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u54CE\u5440\uFF0C\u6211\u5C31\u731C\u5230\u9019\u5B69\u5B50\u4E00\u5B9A\u6703\u6DCB\u5230\u96E8\u5462\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 162
+      debugIndex: 164
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u5927\u516C\u60A8\u52D5\u4F5C\u6BD4\u6211\u9084\u5FEB\uFF0C\u90FD\u9084\u6C92\u7B49\u6211\u628A\u71B1\u6BDB\u5DFE\u9001\u904E\u4F86\u5462\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 163
+      debugIndex: 165
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u2026\u2026\u6211\u53EA\u662F\u4E0D\u60F3\u770B\u54E1\u5DE5\u611F\u5192\u50B3\u67D3\u7D66\u5168\u838A\u5712\uFF0C\u5230\u6642\u5019\u6C92\u4EBA\u66FF\u6211\u6CE1\u8336\u800C\u5DF2\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 164
+      debugIndex: 166
+      strings:
+      - Character
+      - "\u59731\u6A02"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u662F\u662F\u662F\uFF0C\u5927\u516C\u8AAA\u5F97\u5C0D\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 165
+      debugIndex: 167
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u4F86\uFF0C\u5148\u5750\u5230\u58C1\u7210\u65C1\u908A\u7684\u6C99\u767C\u4E0A\uFF0C\u628A\u9019\u689D\u6BDB\u6BEF\u62AB\u8457\u3002\u982D\u9AEE\u90FD\u6FD5\u900F\u4E86\uFF0C\u4E0D\u64E6\u4E7E\u53EF\u662F\u6703\u982D\u75DB\u7684\u5594\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 166
+      debugIndex: 168
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u8B1D\u8B1D\u514B\u840A\u5152\u5C0F\u59D0\uFF01\u4E5F\u8B1D\u8B1D\u5927\u516C\u5927\u4EBA\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 167
+      debugIndex: 169
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u4E56\u4E56\u7E2E\u5728\u58C1\u7210\u908A\u7684\u8EDF\u588A\u6C99\u767C\u4E0A\uFF0C\u514B\u840A\u5152\u719F\u7DF4\u5730\u66FF\u6211\u64E6\u8457\u9AEE\u68A2\uFF0C\u52D5\u4F5C\u6EAB\u67D4\u5F97\u5DEE\u9EDE\u8B93\u6211\u7761\u8457\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 168
+      debugIndex: 170
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u65E2\u7136\u6FD5\u8457\u8863\u670D\u4E0D\u80FD\u51FA\u53BB\u5439\u98A8\uFF0C\u9019\u534A\u500B\u5C0F\u6642\u5C31\u7559\u5728\u9019\u88E1\u5F85\u547D\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 169
+      debugIndex: 171
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u525B\u597D\uFF0C\u6700\u53F3\u908A\u90A3\u500B\u66F8\u67B6\u7684\u5206\u985E\u4E82\u4E03\u516B\u7CDF\uFF0C\u59B3\u7B49\u982D\u9AEE\u4E7E\u4E86\uFF0C\u9806\u624B\u6309\u5E74\u4EFD\u6392\u597D\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 170
+      debugIndex: 172
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9075\u547D\uFF01\u4EA4\u7D66\u6211\u5427\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 171
+      debugIndex: 225
+      strings:
       - EndScenario
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Start
     type: 1
-    textLength: 1635
+    textLength: 4578
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
     entityIndexTbl: 
@@ -1149,9 +2556,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings:
+      - Cg4
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Cg4.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 10
+      debugIndex: 10
+      strings:
+      - Cg5
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Cg5.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Texture
     type: 1
-    textLength: 215
+    textLength: 245
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
   - rows:
@@ -1425,9 +2862,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u76E4\u5B50\u8072"
+      - "\u76E4\u5B50\u8072"
+      - Se
+      - "\u76E4\u5B50\u8072"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Sound
     type: 1
-    textLength: 70
+    textLength: 81
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
   - rows:
@@ -1460,9 +2907,18 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - Claire_affection
+      - Int
+      - 0
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Param
     type: 1
-    textLength: 65
+    textLength: 85
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
   - rows:
@@ -2299,12 +3755,1743 @@ MonoBehaviour:
     - rowIndex: 65
       debugIndex: 65
       strings:
+      - Bg
+      - "\u8D70\u5ECA"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 66
+      debugIndex: 66
+      strings:
+      - Bgm
+      - Happy
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 67
+      debugIndex: 67
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F86\u5230\u5967\u723E\u7DAD\u65AF\u838A\u5712\u7684\u7B2C\u4E09\u5929\uFF0C\u6211\u7D42\u65BC\u7A0D\u5FAE\u6478\u6E05\u4E86\u9019\u88E1\u7684\u52D5\u7DDA\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 68
+      debugIndex: 68
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4ECA\u5929\u7684\u4EFB\u52D9\u5F88\u7C21\u55AE\u2014\u2014\u628A\u525B\u6CE1\u597D\u7684\u4F2F\u7235\u8336\u548C\u9EDE\u5FC3\uFF0C\u9001\u5230\u5927\u516C\u7684\u66F8\u623F\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 69
+      debugIndex: 69
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u2026\u2026\u7406\u8AD6\u4E0A\u5F88\u7C21\u55AE\uFF0C\u53EA\u8981\u6211\u4E0D\u8981\u88AB\u81EA\u5DF1\u8EAB\u4E0A\u7684\u570D\u88D9\u5E36\u5B50\u7D46\u5012\u7684\u8A71\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 70
+      debugIndex: 70
+      strings:
+      - Se
+      - "\u76E4\u5B50\u8072"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 71
+      debugIndex: 71
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u300C\u55DA\u54C7\u2014\u2014\uFF01\u300D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 72
+      debugIndex: 72
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5C0F\u5FC3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 73
+      debugIndex: 73
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5C31\u5728\u8336\u676F\u5DEE\u9EDE\u98DB\u51FA\u53BB\u7684\u77AC\u9593\uFF0C\u4E00\u96D9\u6234\u8457\u767D\u624B\u5957\u7684\u624B\u7A69\u7A69\u6258\u4F4F\u4E86\u6258\u76E4\u5E95\u90E8\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 74
+      debugIndex: 74
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u514B\u840A\u5152\u4E0D\u77E5\u4F55\u6642\u51FA\u73FE\u5728\u6211\u8EAB\u5074\uFF0C\u9023\u547C\u5438\u90FD\u6C92\u6709\u4E82\u4E00\u4E0B\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 75
+      debugIndex: 75
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u514B\u3001\u514B\u840A\u5152\u5C0F\u59D0\uFF01\u8B1D\u5929\u8B1D\u5730\uFF0C\u5DEE\u9EDE\u5C31\u8981\u8CE0\u511F\u4E00\u53EA\u6BD4\u6211\u4EBA\u9084\u8CB4\u7684\u9AA8\u74F7\u676F\u4E86\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 76
+      debugIndex: 76
+      strings:
+      - Character
+      - "\u59731\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u771F\u662F\u4E0D\u8B93\u4EBA\u7701\u5FC3\u5462\u3002\u9019\u5957\u8336\u5177\u78BA\u5BE6\u662F\u53E4\u8463\uFF0C\u6454\u7834\u4E86\u5927\u516C\u5927\u6982\u6703\u7F70\u59B3\u6D17\u4E00\u500B\u6708\u7684\u7897\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 77
+      debugIndex: 77
+      strings:
+      - Character
+      - "\u59731\u54C0"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0D\u904E\u6BD4\u8D77\u676F\u5B50\uFF0C\u6211\u66F4\u64D4\u5FC3\u71B1\u8336\u6703\u71D9\u5230\u59B3\u7684\u624B\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 78
+      debugIndex: 78
+      strings:
+      - Character
+      - "\u59731\u54C0"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u8B93\u6211\u770B\u770B\uFF0C\u6709\u6C92\u6709\u7051\u5230\u8896\u5B50\u4E0A\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 79
+      debugIndex: 79
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6C92\u6709\u6C92\u6709\uFF0C\u59B3\u53CD\u61C9\u592A\u5FEB\u4E86\uFF0C\u9023\u4E00\u6EF4\u90FD\u6C92\u7051\u51FA\u4F86\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 80
+      debugIndex: 80
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u90A3\u5C31\u597D\u3002\u59B3\u770B\u59B3\uFF0C\u982D\u9AEE\u90FD\u8DD1\u4E82\u4E86\uFF0C\u7AD9\u597D\u5225\u52D5\u5594\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 81
+      debugIndex: 81
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5979\u9806\u624B\u5E6B\u6211\u628A\u6ED1\u843D\u7684\u9AEE\u7D72\u5225\u5230\u8033\u5F8C\uFF0C\u52D5\u4F5C\u8F15\u67D4\u5F97\u8B93\u4EBA\u6709\u9EDE\u4E0D\u597D\u610F\u601D\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 82
+      debugIndex: 82
+      strings:
+      - Character
+      - "\u59731\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u8A71\u8AAA\u56DE\u4F86\uFF0C\u6628\u5929\u6559\u59B3\u8D70\u7684\u90A3\u689D\u5074\u5ECA\uFF0C\u4ECA\u5929\u600E\u9EBC\u6C92\u8D70\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 83
+      debugIndex: 83
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u60F3\u8AAA\u6B63\u5EF3\u6BD4\u8F03\u4EAE\uFF0C\u7D50\u679C\u5730\u6BEF\u908A\u7DE3\u6709\u9EDE\u7FF9\u8D77\u4F86\uFF0C\u5DEE\u9EDE\u5C31\u8868\u6F14\u539F\u5730\u8D77\u98DB\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 84
+      debugIndex: 84
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u5475\u5475\uFF0C\u4E0B\u6B21\u8A18\u5F97\u9760\u7246\u8D70\u3002\u9019\u88E1\u7684\u5EFA\u7BC9\u8001\u820A\uFF0C\u9023\u5730\u6BEF\u90FD\u5728\u6B3A\u8CA0\u65B0\u4EBA\u5462\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 85
+      debugIndex: 85
+      strings:
+      - Character
+      - "\u59731\u54C0"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u5C0D\u4E86\uFF0C\u525B\u624D\u5728\u5EDA\u623F\u770B\u59B3\u597D\u50CF\u5F88\u7D2F\uFF0C\u81C9\u8272\u4E5F\u6709\u9EDE\u767D\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 86
+      debugIndex: 86
+      strings:
+      - Character
+      - "\u59731\u6A02"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u9019\u662F\u4ECA\u5929\u5269\u4E0B\u7684\u70E4\u53F8\u5EB7\uFF0C\u5857\u4E86\u59B3\u6628\u5929\u591A\u770B\u5169\u773C\u7684\u8393\u679C\u91AC\u3002\u8D81\u5927\u516C\u6C92\u6CE8\u610F\uFF0C\u5148\u5403\u4E00\u53E3\u588A\u588A\u809A\u5B50\u5427\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 87
+      debugIndex: 87
+      strings:
+      - BgEvent
+      - Cg4
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 88
+      debugIndex: 88
+      strings:
+      - WaitInput
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 89
+      debugIndex: 89
+      strings:
+      - BgEventOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 90
+      debugIndex: 90
+      strings:
+      - Bg
+      - "\u8D70\u5ECA"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 91
+      debugIndex: 91
+      strings:
+      - Selection
+      - '*Choice_Feed'
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5F35\u5634\u8B93\u514B\u840A\u5152\u9935\uFF08\u7A0D\u5FAE\u6709\u9EDE\u5BB3\u7F9E\uFF09"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 92
+      debugIndex: 92
+      strings:
+      - Selection
+      - '*Choice_EatSelf'
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u81EA\u5DF1\u63A5\u904E\u4F86\u5FEB\u901F\u5403\u6389"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 93
+      debugIndex: 93
+      strings:
+      - '*Choice_Feed'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 94
+      debugIndex: 94
+      strings:
+      - Param
+      - Claire_affection+= 2
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 95
+      debugIndex: 95
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u90A3\u3001\u90A3\u5C31\u606D\u656C\u4E0D\u5982\u5F9E\u547D\u4E86\u2026\u2026\u5514\uFF0C\u597D\u597D\u5403\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 96
+      debugIndex: 96
+      strings:
+      - Character
+      - "\u59731\u6A02"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u5475\u5475\uFF0C\u50CF\u96BB\u8CAA\u5403\u7684\u5C0F\u677E\u9F20\u4E00\u6A23\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 97
+      debugIndex: 97
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u6162\u4E00\u9EDE\uFF0C\u6C92\u6709\u4EBA\u6703\u8DDF\u59B3\u6436\u3002\u5634\u89D2\u6CBE\u5230\u4E00\u9EDE\u5C51\u5C51\u4E86\uFF0C\u5225\u52D5\u2014\u2014"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 98
+      debugIndex: 98
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5979\u6EFF\u8DB3\u5730\u7787\u8D77\u7D2B\u8272\u7684\u773C\u775B\uFF0C\u8F15\u8F15\u64E6\u6389\u6211\u5634\u89D2\u7684\u4E00\u9EDE\u788E\u5C51\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 99
+      debugIndex: 99
+      strings:
+      - Jump
+      - '*After_Scone'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 100
+      debugIndex: 100
+      strings:
+      - '*Choice_EatSelf'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 101
+      debugIndex: 101
+      strings:
+      - Param
+      - Claire_affection+= 1
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 102
+      debugIndex: 102
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u8B1D\u8B1D\u514B\u840A\u5152\u5C0F\u59D0\uFF01\u6211\u5F97\u8D95\u5FEB\u5403\uFF0C\u4E0D\u7136\u88AB\u5927\u516C\u767C\u73FE\u5C31\u6158\u4E86"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 103
+      debugIndex: 103
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u6162\u6162\u5403\u6C92\u95DC\u4FC2\uFF0C\u9019\u9EDE\u6642\u9593\uFF0C\u6211\u9084\u662F\u80FD\u5E6B\u59B3\u62D6\u4F4F\u7684\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 104
+      debugIndex: 104
+      strings:
+      - Character
+      - "\u59731\u54C0"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u5927\u516C\u96D6\u7136\u5634\u4E0A\u5147\uFF0C\u4F46\u5176\u5BE6\u4E5F\u6C92\u90A3\u9EBC\u4E0D\u8B1B\u9053\u7406\u2026\u2026\u5927\u6982\u5427\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 105
+      debugIndex: 105
+      strings:
+      - '*After_Scone'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 106
+      debugIndex: 106
+      strings:
+      - StopBgm
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 107
+      debugIndex: 107
+      strings:
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 108
+      debugIndex: 108
+      strings:
+      - Bgoff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 109
+      debugIndex: 109
+      strings:
+      - Bg
+      - "\u8FA6\u516C\u5BA4"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 110
+      debugIndex: 110
+      strings:
+      - Bgm
+      - Fake
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 111
+      debugIndex: 111
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u7A0D\u5FAE\u88DC\u5145\u5B8C\u9AD4\u529B\u5F8C\uFF0C\u6211\u7AEF\u8457\u8336\u76E4\u6572\u4E86\u6572\u66F8\u623F\u7684\u9580\uFF0C\u8D70\u9032\u4E86\u660E\u4EAE\u7684\u623F\u9593\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 112
+      debugIndex: 112
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F0A\u840A\u7433\u5927\u516C\u4F9D\u7136\u5750\u5728\u66F8\u684C\u5F8C\u6279\u6539\u516C\u6587\uFF0C\u91D1\u8272\u7684\u77ED\u9AEE\u5728\u5348\u5F8C\u967D\u5149\u4E0B\u6CDB\u8457\u6DE1\u6DE1\u7684\u5149\u6FA4\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 113
+      debugIndex: 113
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5979\u982D\u4E5F\u6C92\u62AC\uFF0C\u53EA\u662F\u7528\u4E00\u8CAB\u51B7\u6DE1\u7684\u8A9E\u6C23\u958B\u53E3\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 114
+      debugIndex: 114
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u6BD4\u9810\u5B9A\u6642\u9593\u665A\u4E86\u4E09\u5206\u9418\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 115
+      debugIndex: 115
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u8A18\u5F97\u6211\u6709\u8AAA\u904E\uFF0C\u838A\u5712\u88E1\u4E0D\u990A\u6C92\u6709\u6642\u9593\u89C0\u5FF5\u7684\u54E1\u5DE5\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 116
+      debugIndex: 116
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u975E\u3001\u975E\u5E38\u62B1\u6B49\uFF01\u525B\u624D\u5728\u8D70\u5ECA\u5DEE\u9EDE\u6ED1\u5012\uFF0C\u591A\u8667\u514B\u840A\u5152\u5C0F\u59D0\u5E6B\u5FD9\u2014\u2014"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 117
+      debugIndex: 117
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u2026\u2026\u6ED1\u5012\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 118
+      debugIndex: 118
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u5730\u6BEF\u908A\u7DE3\u53C8\u7FF9\u8D77\u4F86\u4E86\uFF1F\u6C92\u53D7\u50B7\u5C31\u597D\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 119
+      debugIndex: 119
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5979\u505C\u9813\u4E86\u534A\u79D2\uFF0C\u9019\u624D\u62AC\u8D77\u85CD\u8272\u7684\u773C\u775B\u6383\u4E86\u6211\u4E00\u773C\uFF0C\u6700\u5F8C\u8996\u7DDA\u843D\u5728\u6211\u5634\u89D2\u2014\u2014\u4EE5\u53CA\u6211\u8EAB\u65C1\u7B11\u5F97\u4E00\u81C9\u7121\u5BB3\u7684\u514B\u840A\u5152\u8EAB\u4E0A\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 120
+      debugIndex: 120
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0D\u904E\uFF0C\u59B3\u770B\u8D77\u4F86\u5012\u662F\u4E0D\u50CF\u525B\u53D7\u904E\u9A5A\u5687\u7684\u6A23\u5B50\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 121
+      debugIndex: 121
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u514B\u840A\u5152\u3002\u8336\u76E4\u88E1\u5C11\u4E86\u4E00\u584A\u53F8\u5EB7\uFF0C\u5EDA\u623F\u7684\u54C1\u7BA1\u4EC0\u9EBC\u6642\u5019\u8B8A\u5DEE\u4E86\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 122
+      debugIndex: 122
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u54E6\uFF1F\u5927\u516C\u7684\u773C\u775B\u9084\u662F\u9019\u9EBC\u92B3\u5229\u5462\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 123
+      debugIndex: 123
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u4E5F\u8A31\u662F\u70E4\u76E4\u592A\u6EFF\uFF0C\u6211\u66FF\u5927\u516C\u300E\u5148\u6AA2\u67E5\u300F\u904E\u4E00\u584A\u4E86\u5427\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 124
+      debugIndex: 124
+      strings:
+      - Character
+      - "\u59731\u54C0"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u7562\u7ADF\u9019\u5B69\u5B50\u770B\u8D77\u4F86\u5F88\u8F9B\u82E6\uFF0C\u9700\u8981\u88DC\u5145\u9EDE\u7CD6\u5206\u624D\u80FD\u597D\u597D\u5DE5\u4F5C\u3002\u800C\u4E14\u8393\u679C\u91AC\u653E\u4E45\u4E86\u6703\u5F71\u97FF\u98A8\u5473\uFF0C\u60A8\u8AAA\u5C0D\u5427\uFF0C\u5927\u516C\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 125
+      debugIndex: 125
+      strings:
+      - Character
+      - "\u59731\u54C0"
+      - 
+      - "\u5DE6\u908A"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 126
+      debugIndex: 126
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u53F3\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u6AA2\u67E5\u54C1\u7BA1\u9700\u8981\u628A\u6574\u584A\u90FD\u5403\u6389\u55CE\uFF1F\u6211\u600E\u9EBC\u4E0D\u77E5\u9053\u5973\u50D5\u9577\u9084\u6709\u9019\u7A2E\u8077\u6B0A\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 127
+      debugIndex: 127
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u9019\u53EB\u63D0\u524D\u66FF\u5927\u516C\u6392\u9664\u98A8\u96AA\uFF0C\u4E5F\u7B97\u662F\u6211\u7684\u4E00\u9EDE\u79C1\u5FC3\u5427\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 128
+      debugIndex: 128
+      strings:
+      - Character
+      - "\u59731\u54C0"
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u5982\u679C\u5927\u516C\u4ECB\u610F\uFF0C\u6211\u9019\u5C31\u53BB\u5EDA\u623F\u518D\u70E4\u4E00\u76E4\u65B0\u7684\uFF0C\u53EA\u662F\u2026\u2026\u90A3\u6A23\u53EF\u80FD\u53C8\u6703\u8B93\u9019\u5B69\u5B50\u591A\u8DD1\u4E00\u8D9F\u5594\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 129
+      debugIndex: 129
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\uFF08\u7B49\u3001\u7B49\u7B49\uFF0C\u9019\u5169\u500B\u4EBA\u70BA\u4EC0\u9EBC\u597D\u50CF\u9694\u7A7A\u5728\u653E\u9583\u96FB\u2026\u2026\u662F\u6211\u932F\u89BA\u55CE\uFF1F\uFF09"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 130
+      debugIndex: 130
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F0A\u840A\u7433\u6DE1\u6DE1\u5730\u54FC\u4E86\u4E00\u8072\uFF0C\u4F38\u624B\u62FF\u8D77\u8336\u676F\u559D\u4E86\u4E00\u53E3\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 131
+      debugIndex: 131
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u53F3\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0D\u7528\u4E86\uFF0C\u4E00\u76E4\u5C31\u5920\u4E86\u3002\u7D05\u8336\u6EAB\u5EA6\u525B\u597D\uFF0C\u9019\u6B21\u7B97\u59B3\u53CA\u683C\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 132
+      debugIndex: 132
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u53F3\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0B\u6B21\u8981\u88DC\u5145\u7CD6\u5206\uFF0C\u76F4\u63A5\u5750\u8457\u5403\u3002\u6211\u4E0D\u559C\u6B61\u54E1\u5DE5\u5728\u8D70\u5ECA\u4E0A\u908A\u8D70\u908A\u5403\uFF0C\u4E5F\u4E0D\u559C\u6B61\u6709\u4EBA\u501F\u82B1\u737B\u4F5B\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 133
+      debugIndex: 133
+      strings:
+      - Character
+      - "\u59731\u6A02"
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u662F\uFF0C\u6211\u6703\u597D\u597D\u8A18\u4F4F\u7684\uFF0C\u5927\u516C\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 134
+      debugIndex: 134
+      strings:
+      - BgEvent
+      - Cg5
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5979\u8AAA\u5B8C\uFF0C\u9806\u624B\u5F9E\u66F8\u684C\u62BD\u5C5C\u88E1\u63A8\u4E86\u4E00\u5C0F\u789F\u5305\u88DD\u7CBE\u7DFB\u7684\u8702\u871C\u65B9\u7CD6\u5230\u684C\u7DE3\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 135
+      debugIndex: 135
+      strings:
+      - WaitInput
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 136
+      debugIndex: 136
+      strings:
+      - BgEventOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 137
+      debugIndex: 137
+      strings:
+      - Bg
+      - "\u8FA6\u516C\u5BA4"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 138
+      debugIndex: 138
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u2026\u2026\u90A3\u662F\u9818\u4E3B\u6703\u8B70\u7684\u4F34\u624B\u79AE\uFF0C\u6211\u4E0D\u5403\u751C\u98DF\u3002\u653E\u8457\u4E5F\u662F\u6D6A\u8CBB\uFF0C\u59B3\u62FF\u53BB\u8655\u7406\u6389\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 139
+      debugIndex: 139
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u54A6\uFF1F\u7D66\u6211\u55CE\uFF1F\u9019\u5305\u88DD\u770B\u8D77\u4F86\u5F88\u8CB4\u8036\u2026\u2026\u8B1D\u8B1D\u5927\u516C\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 140
+      debugIndex: 140
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0D\u7528\u8B1D\u6211\uFF0C\u90A3\u662F\u9806\u624B\u7684\u3002\u6211\u53EA\u662F\u4E0D\u559C\u6B61\u684C\u4E0A\u5806\u6EFF\u6C92\u7528\u7684\u6771\u897F\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 141
+      debugIndex: 141
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u9084\u6709\uFF0C\u4E0D\u6E96\u518D\u7B28\u624B\u7B28\u8173\u7684\uFF0C\u4E0B\u6B21\u6253\u7FFB\u8336\u6C34\u5C31\u6263\u59B3\u85AA\u6C34\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 142
+      debugIndex: 142
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u53F3\u908A"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 143
+      debugIndex: 143
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u807D\u898B\u4E86\u55CE\uFF1F\u5927\u516C\u9019\u662F\u5728\u95DC\u5FC3\u59B3\u5594\u3002\u96D6\u7136\u65B9\u5F0F\u6BD4\u8F03\u7279\u5225\u4E00\u9EDE\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 144
+      debugIndex: 144
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u53F3\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u514B\u840A\u5152\uFF0C\u59B3\u4ECA\u5929\u7684\u8A71\u7279\u5225\u591A\u3002\u6771\u5074\u82B1\u623F\u7684\u5831\u8868\u9084\u6C92\u9001\u904E\u4F86\u5427\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 145
+      debugIndex: 145
+      strings:
+      - Character
+      - "\u59731\u6A02"
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u54CE\u5440\uFF0C\u88AB\u767C\u73FE\u4E86\u3002\u90A3\u9EBC\u6211\u5C31\u5148\u4E0D\u6253\u64FE\u5927\u516C\u8207\u300E\u8655\u7406\u4F34\u624B\u79AE\u300F\u7684\u6642\u9593\u4E86\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 146
+      debugIndex: 146
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u96D6\u7136\u5634\u4E0A\u9084\u662F\u9019\u9EBC\u5147\uFF0C\u4F46\u624B\u88E1\u7684\u8702\u871C\u65B9\u7CD6\u537B\u6696\u70D8\u70D8\u7684\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 147
+      debugIndex: 147
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u770B\u8457\u514B\u840A\u5152\u5728\u4E00\u65C1\u610F\u5473\u6DF1\u9577\u5730\u5FAE\u7B11\uFF0C\u6211\u62B1\u8457\u7A7A\u6258\u76E4\u4E5F\u8D95\u7DCA\u8DDF\u8457\u9000\u51FA\u4E86\u66F8\u623F\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 148
+      debugIndex: 148
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5C31\u5728\u9580\u5373\u5C07\u95DC\u4E0A\u7684\u90A3\u4E00\u523B\uFF0C\u6211\u7121\u610F\u9593\u56DE\u982D\u77A5\u4E86\u4E00\u773C\u2014\u2014"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 149
+      debugIndex: 149
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F0A\u840A\u7433\u4E26\u6C92\u6709\u7E7C\u7E8C\u770B\u6587\u4EF6\uFF0C\u800C\u662F\u900F\u904E\u9580\u7E2B\uFF0C\u975C\u975C\u5730\u671B\u8457\u6211\u96E2\u958B\u7684\u65B9\u5411\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 150
+      debugIndex: 150
+      strings:
+      - StopBgm
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 151
+      debugIndex: 151
+      strings:
+      - Bgoff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 152
+      debugIndex: 152
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 153
+      debugIndex: 153
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F86\u5230\u5967\u723E\u7DAD\u65AF\u838A\u5712\u7684\u7B2C\u4E8C\u500B\u6708\uFF0C\u6211\u5DF2\u7D93\u5B8C\u5168\u7FD2\u6163\u4E86\u9019\u88E1\u7684\u7BC0\u594F\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 154
+      debugIndex: 154
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4ECA\u5929\u539F\u672C\u6253\u7B97\u53BB\u5EAD\u5712\u6536\u66EC\u4E7E\u7684\u5E8A\u55AE\uFF0C\u8AB0\u77E5\u9053\u5929\u6C23\u8AAA\u8B8A\u5C31\u8B8A\uFF0C\u8F49\u773C\u5C31\u4E0B\u8D77\u4E86\u50BE\u76C6\u5927\u96E8\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 155
+      debugIndex: 155
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 156
+      debugIndex: 156
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u54C8\u557E\u2014\u2014\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 157
+      debugIndex: 157
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u63C9\u4E86\u63C9\u9F3B\u5B50\uFF0C\u62B1\u8457\u525B\u6436\u6551\u56DE\u4F86\u7684\u5E8A\u55AE\u7AD9\u5728\u66F8\u623F\u9580\u53E3\uFF0C\u8896\u53E3\u9084\u6FD5\u4E86\u4E00\u5C0F\u584A\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 158
+      debugIndex: 158
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u7AD9\u5728\u9580\u53E3\u5439\u51B7\u98A8\uFF0C\u662F\u5ACC\u838A\u5712\u7684\u91AB\u85E5\u8CBB\u592A\u591A\uFF0C\u60F3\u66FF\u6211\u6E2C\u8A66\u4E00\u4E0B\u55CE\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 159
+      debugIndex: 159
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u975E\u3001\u975E\u5E38\u62B1\u6B49\uFF0C\u5927\u516C\u5927\u4EBA\uFF01\u6211\u53EA\u662F\u60F3\u5148\u628A\u9019\u758A\u55AE\u5B50\u653E\u56DE\u65C1\u908A\u7684\u5132\u85CF\u5BA4\uFF0C\u99AC\u4E0A\u5C31\u53BB\u63DB\u8863\u670D\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 160
+      debugIndex: 160
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u9032\u4F86\u3002\u9580\u95DC\u4E0A\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 161
+      debugIndex: 161
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5979\u628A\u7FBD\u6BDB\u7B46\u5F80\u684C\u4E0A\u4E00\u653E\uFF0C\u8D77\u8EAB\u7E5E\u904E\u66F8\u684C\u8D70\u4E86\u904E\u4F86\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 162
+      debugIndex: 162
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5E73\u6642\u7E3D\u89BA\u5F97\u5979\u9AD8\u4E0D\u53EF\u6500\uFF0C\u8D70\u8FD1\u4E86\u624D\u767C\u73FE\uFF0C\u5979\u8EAB\u4E0A\u6709\u7A2E\u5F88\u6DE1\u7684\u96EA\u677E\u8207\u820A\u66F8\u9801\u7684\u6C23\u5473\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 163
+      debugIndex: 163
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u54CE\u5440\uFF0C\u6211\u5C31\u731C\u5230\u9019\u5B69\u5B50\u4E00\u5B9A\u6703\u6DCB\u5230\u96E8\u5462\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 164
+      debugIndex: 164
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u5927\u516C\u60A8\u52D5\u4F5C\u6BD4\u6211\u9084\u5FEB\uFF0C\u90FD\u9084\u6C92\u7B49\u6211\u628A\u71B1\u6BDB\u5DFE\u9001\u904E\u4F86\u5462\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 165
+      debugIndex: 165
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u2026\u2026\u6211\u53EA\u662F\u4E0D\u60F3\u770B\u54E1\u5DE5\u611F\u5192\u50B3\u67D3\u7D66\u5168\u838A\u5712\uFF0C\u5230\u6642\u5019\u6C92\u4EBA\u66FF\u6211\u6CE1\u8336\u800C\u5DF2\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 166
+      debugIndex: 166
+      strings:
+      - Character
+      - "\u59731\u6A02"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u662F\u662F\u662F\uFF0C\u5927\u516C\u8AAA\u5F97\u5C0D\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 167
+      debugIndex: 167
+      strings:
+      - Character
+      - "\u59731\u559C"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u4F86\uFF0C\u5148\u5750\u5230\u58C1\u7210\u65C1\u908A\u7684\u6C99\u767C\u4E0A\uFF0C\u628A\u9019\u689D\u6BDB\u6BEF\u62AB\u8457\u3002\u982D\u9AEE\u90FD\u6FD5\u900F\u4E86\uFF0C\u4E0D\u64E6\u4E7E\u53EF\u662F\u6703\u982D\u75DB\u7684\u5594\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 168
+      debugIndex: 168
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u8B1D\u8B1D\u514B\u840A\u5152\u5C0F\u59D0\uFF01\u4E5F\u8B1D\u8B1D\u5927\u516C\u5927\u4EBA\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 169
+      debugIndex: 169
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u4E56\u4E56\u7E2E\u5728\u58C1\u7210\u908A\u7684\u8EDF\u588A\u6C99\u767C\u4E0A\uFF0C\u514B\u840A\u5152\u719F\u7DF4\u5730\u66FF\u6211\u64E6\u8457\u9AEE\u68A2\uFF0C\u52D5\u4F5C\u6EAB\u67D4\u5F97\u5DEE\u9EDE\u8B93\u6211\u7761\u8457\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 170
+      debugIndex: 170
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u65E2\u7136\u6FD5\u8457\u8863\u670D\u4E0D\u80FD\u51FA\u53BB\u5439\u98A8\uFF0C\u9019\u534A\u500B\u5C0F\u6642\u5C31\u7559\u5728\u9019\u88E1\u5F85\u547D\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 171
+      debugIndex: 171
+      strings:
+      - Character
+      - "\u59732\u6012"
+      - 
+      - "\u4E2D\u9593"
+      - 
+      - 
+      - 
+      - 
+      - "\u525B\u597D\uFF0C\u6700\u53F3\u908A\u90A3\u500B\u66F8\u67B6\u7684\u5206\u985E\u4E82\u4E03\u516B\u7CDF\uFF0C\u59B3\u7B49\u982D\u9AEE\u4E7E\u4E86\uFF0C\u9806\u624B\u6309\u5E74\u4EFD\u6392\u597D\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 172
+      debugIndex: 172
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9075\u547D\uFF01\u4EA4\u7D66\u6211\u5427\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 173
+      debugIndex: 173
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 174
+      debugIndex: 174
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 175
+      debugIndex: 175
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 176
+      debugIndex: 176
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 177
+      debugIndex: 177
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 178
+      debugIndex: 178
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 179
+      debugIndex: 179
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 180
+      debugIndex: 180
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 181
+      debugIndex: 181
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 182
+      debugIndex: 182
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 183
+      debugIndex: 183
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 184
+      debugIndex: 184
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 185
+      debugIndex: 185
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 186
+      debugIndex: 186
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 187
+      debugIndex: 187
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 188
+      debugIndex: 188
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 189
+      debugIndex: 189
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 190
+      debugIndex: 190
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 191
+      debugIndex: 191
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 192
+      debugIndex: 192
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 193
+      debugIndex: 193
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 194
+      debugIndex: 194
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 195
+      debugIndex: 195
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 196
+      debugIndex: 196
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 197
+      debugIndex: 197
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 198
+      debugIndex: 198
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 199
+      debugIndex: 199
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 200
+      debugIndex: 200
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 201
+      debugIndex: 201
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 202
+      debugIndex: 202
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 203
+      debugIndex: 203
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 204
+      debugIndex: 204
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 205
+      debugIndex: 205
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 206
+      debugIndex: 206
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 207
+      debugIndex: 207
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 208
+      debugIndex: 208
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 209
+      debugIndex: 209
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 210
+      debugIndex: 210
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 211
+      debugIndex: 211
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 212
+      debugIndex: 212
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 213
+      debugIndex: 213
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 214
+      debugIndex: 214
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 215
+      debugIndex: 215
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 216
+      debugIndex: 216
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 217
+      debugIndex: 217
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 218
+      debugIndex: 218
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 219
+      debugIndex: 219
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 220
+      debugIndex: 220
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 221
+      debugIndex: 221
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 222
+      debugIndex: 222
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 223
+      debugIndex: 223
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 224
+      debugIndex: 224
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 225
+      debugIndex: 225
+      strings:
       - EndScenario
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Start
     type: 1
-    textLength: 1635
+    textLength: 4578
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
