@@ -78,7 +78,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .7
+      - .55
       - 
       - "\u59731\u6A02"
       - 
@@ -184,7 +184,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "Icon/Q\u5973\u559C"
+      - "Icon/Q\u59732\u559C"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -262,7 +262,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Character
     type: 1
-    textLength: 345
+    textLength: 347
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
   - rows:
