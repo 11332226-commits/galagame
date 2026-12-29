@@ -381,6 +381,21 @@ MonoBehaviour:
     - rowIndex: 7
       debugIndex: 7
       strings:
+      - Black
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Black.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
       - "\u7CD6\u679C"
       - Sprite
       - 
@@ -393,8 +408,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 8
-      debugIndex: 8
+    - rowIndex: 9
+      debugIndex: 9
       strings:
       - Cg1
       - Event
@@ -408,8 +423,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 9
-      debugIndex: 9
+    - rowIndex: 10
+      debugIndex: 10
       strings:
       - Cg2
       - Event
@@ -423,8 +438,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 10
-      debugIndex: 10
+    - rowIndex: 11
+      debugIndex: 11
       strings:
       - Cg3
       - Event
@@ -438,8 +453,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 11
-      debugIndex: 11
+    - rowIndex: 12
+      debugIndex: 12
       strings:
       - Cg4
       - Event
@@ -453,8 +468,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 12
-      debugIndex: 12
+    - rowIndex: 13
+      debugIndex: 13
       strings:
       - Cg5
       - Event
@@ -468,8 +483,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 13
-      debugIndex: 13
+    - rowIndex: 14
+      debugIndex: 14
       strings:
       - Cg6
       - Event
@@ -483,8 +498,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 14
-      debugIndex: 14
+    - rowIndex: 15
+      debugIndex: 15
       strings:
       - Cg7
       - Event
@@ -498,8 +513,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 15
-      debugIndex: 15
+    - rowIndex: 16
+      debugIndex: 16
       strings:
       - Cg8
       - Event
@@ -515,7 +530,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Texture
     type: 1
-    textLength: 318
+    textLength: 334
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 73dbb3ebe94de0244b0546064b19e28c, type: 3}
   - rows:
